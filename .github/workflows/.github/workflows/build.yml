@@ -1,4 +1,4 @@
-name:.github/workflows/build.yml
+name: Build CatGame
 
 on:
   workflow_dispatch:
