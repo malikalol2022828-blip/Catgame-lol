@@ -11,6 +11,7 @@ fullscreen = 1
 
 # Устройства Android 6.0+; обе распространённые ARM-архитектуры.
 android.api = 35
+android.build_tools_version = 35.0.0
 android.minapi = 23
 android.ndk = 27c
 android.archs = arm64-v8a, armeabi-v7a
